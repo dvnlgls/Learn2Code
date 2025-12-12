@@ -1,0 +1,33 @@
+# Ignore Mac specific files and directories
+.DS_Store
+.build/
+DerivedData
+Profiles
+
+# Ignore Mac specific files
+*.swp
+*.lock
+*.lck
+*.log
+*.nib
+*.pbxuser
+*.perspective
+*.perspectivev3
+*.pvcx
+*.xcuserstate
+*.xcworkspace
+.xcworkspace
+xcuserdata
+
+# Ignore Mac generated files
+*.gch
+*.pch
+*.xcodeproj/
+project.xcworkspace/
+*.moveddir_cvs
+*.hb
+*.ipynb_checkpoints
+.ipynb_checkpoints
+*.sconsign
+.sconsign_dsym
+*.app.dSYM
